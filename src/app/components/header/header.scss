@@ -1,0 +1,25 @@
+@import "../../app";
+
+.navbar {
+  width: 95%;
+  background-color: $color-dark;
+  border-radius: 25px;
+  margin: 1.5rem 2.5rem;
+  height: 4.5rem;
+  .logo {
+    padding: 1.2rem;
+  }
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .btn-primary {
+      background-color: $color-primary;
+      border: none;
+      border-radius: 18px;
+      padding: 10px 20px;
+      color: $color-dark;
+      font-family: $main-font;
+    }
+  }
+}
