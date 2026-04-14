@@ -1,4 +1,19 @@
 @import "../../app";
+@keyframes jelly {
+  0%,
+  100% {
+    transform: scale(1, 1);
+  }
+  25% {
+    transform: scale(0.9, 1.1);
+  }
+  50% {
+    transform: scale(1.1, 0.9);
+  }
+  75% {
+    transform: scale(0.95, 1.05);
+  }
+}
 
 .navbar {
   width: 95%;
@@ -6,13 +21,50 @@
   border-radius: 25px;
   margin: 1.5rem 2.5rem;
   height: 4.5rem;
-  .logo {
-    padding: 1.2rem;
-  }
+  position: relative;
+  overflow: visible;
   .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    height: 100%;
+    .logoContainer {
+      margin-top: 1.4rem;
+      max-width: fit-content;
+      position: absolute;
+      left: 2.5rem;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .navContainer {
+      width: 80%;
+      margin-left: 8rem;
+      nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        font-family: $main-font;
+        font-size: 1.4rem;
+        .link {
+          color: $white-cardan;
+          text-decoration: none;
+          position: relative;
+          &::before{
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: $color-primary;
+            transition: width 0.5s ease;
+          }
+          &:hover::before {
+            width: 100%;
+          }
+        }
+      }
+    }
     .btn-primary {
       background-color: $color-primary;
       border: none;
@@ -20,6 +72,10 @@
       padding: 10px 20px;
       color: $color-dark;
       font-family: $main-font;
+      margin-right: 1rem;
+      &:hover {
+        cursor: pointer;
+      }
     }
   }
 }
