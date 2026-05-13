@@ -1,81 +1,80 @@
-@import "../../app";
-@keyframes jelly {
-  0%,
-  100% {
-    transform: scale(1, 1);
-  }
-  25% {
-    transform: scale(0.9, 1.1);
-  }
-  50% {
-    transform: scale(1.1, 0.9);
-  }
-  75% {
-    transform: scale(0.95, 1.05);
-  }
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--anthracite);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2.5rem;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
-
-.navbar {
-  width: 95%;
-  background-color: $color-dark;
-  border-radius: 25px;
-  margin: 1.5rem 2.5rem;
-  height: 4.5rem;
-  position: relative;
-  overflow: visible;
-  .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 100%;
-    .logoContainer {
-      margin-top: 1.4rem;
-      max-width: fit-content;
-      position: absolute;
-      left: 2.5rem;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-    .navContainer {
-      width: 80%;
-      margin-left: 8rem;
-      nav {
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-        font-family: $main-font;
-        font-size: 1.4rem;
-        .link {
-          color: $white-cardan;
-          text-decoration: none;
-          position: relative;
-          &::before{
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background-color: $color-primary;
-            transition: width 0.5s ease;
-          }
-          &:hover::before {
-            width: 100%;
-          }
-        }
-      }
-    }
-    .btn-primary {
-      background-color: $color-primary;
-      border: none;
-      border-radius: 18px;
-      padding: 10px 20px;
-      color: $color-dark;
-      font-family: $main-font;
-      margin-right: 1rem;
-      &:hover {
-        cursor: pointer;
-      }
-    }
-  }
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.nav-logo-mark {
+  width: 40px;
+  height: 40px;
+  background: var(--orange);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.nav-logo-mark svg {
+  width: 28px;
+  height: 28px;
+}
+.nav-brand {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--offwhite);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+.nav-links a {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover,
+.nav-links a:focus {
+  color: var(--offwhite);
+  outline: none;
+}
+.nav-links a:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+.btn-nav {
+  background: var(--orange);
+  color: #fff !important;
+  padding: 10px 22px;
+  border-radius: 4px;
+  font-weight: 600 !important;
+  transition: background 0.2s !important;
+}
+.btn-nav:hover {
+  background: var(--orange-dark) !important;
+  color: #fff !important;
 }
