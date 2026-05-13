@@ -432,9 +432,12 @@ body {
   font-size: 48px;
   font-weight: 800;
   line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
   color: var(--offwhite);
 }
-.hero-stat-value span {
+.hero-value-other {
   color: var(--orange);
 }
 .hero-stat-label {

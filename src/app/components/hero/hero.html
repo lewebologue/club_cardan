@@ -4,7 +4,7 @@
     <h1 class="hero-title" id="hero-title">
       Le véhicule<br />
       qu'il vous faut,<br />
-      <em>au prix juste.</em>
+      <em>au juste prix.</em>
     </h1>
     <p class="hero-desc">
       Club Cardan négocie pour vous l'achat de votre prochain véhicule neuf ou d'occasion. Un
@@ -31,19 +31,31 @@
     <div class="hero-badge-block">
       <div class="hero-stat-grid">
         <div class="hero-stat">
-          <div class="hero-stat-value">500<span>+</span></div>
+          <div class="hero-stat-value">
+            <h2 class="hero-value-other">+ </h2>
+            <h2 class="hero-stat-value" [countUp]="100"]>0</h2>
+          </div>
           <div class="hero-stat-label">Véhicules livrés</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-value">98<span>%</span></div>
+          <div class="hero-stat-value">
+            <h2 class="hero-stat-value" [countUp]="98"]>0</h2>
+            <h2 class="hero-value-other">%</h2>
+          </div>
           <div class="hero-stat-label">Clients satisfaits</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-value">15<span>%</span></div>
+          <div class="hero-stat-value">
+            <h2 class="hero-stat-value" [countUp]="15"]>0</h2>
+            <h2 class="hero-value-other">%</h2>
+          </div>
           <div class="hero-stat-label">Économies moy.</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-value">72<span>h</span></div>
+          <div class="hero-stat-value">
+            <h2 class="hero-stat-value" [countUp]="72"]>0</h2>
+            <h2 class="hero-value-other">h</h2>
+          </div>
           <div class="hero-stat-label">Délai de réponse</div>
         </div>
       </div>
